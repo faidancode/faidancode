@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Rifai 👋</h1>
+<h1 align="center">Hi there, I'm Rifai </h1>
 
 <p align="center">
   <em>Fullstack Engineer · 4+ Years Experience · Building Scalable Web & Mobile Apps</em>
@@ -12,19 +12,19 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Result-oriented **Fullstack Engineer** with 4+ years of experience building scalable web and mobile applications across modern frontend and backend ecosystems.
 
-- 🔧 Backend: **PHP (Laravel, CodeIgniter)**, **Node.js (Express)**, real-time systems with **WebSockets**, **REST** & **GraphQL** APIs
-- 🎨 Frontend: Responsive and maintainable UIs with **React**, **Vue**, and **Angular**
-- 📱 Mobile: Cross-platform apps using **React Native**, **Ionic** **Cordova**, and **Capacitor** — with Android builds via **Android Studio**
-- 🚀 Currently expanding into **Golang**, **NestJS**, and **.NET Core** — focused on scalable API architecture and clean service design
-- 🌐 Comfortable with English for technical documentation and business communication.
+- Backend: **PHP (Laravel, CodeIgniter)**, **Node.js (Express)**, real-time systems with **WebSockets**, **REST** & **GraphQL** APIs
+- Frontend: Responsive and maintainable UIs with **React**, **Vue**, and **Angular**
+- Mobile: Cross-platform apps using **React Native**, **Ionic** **Cordova**, and **Capacitor** — with Android builds via **Android Studio**
+- Currently expanding into **Golang**, **NestJS**, and **.NET Core** — focused on scalable API architecture and clean service design
+- Comfortable with English for technical documentation and business communication.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Backend**
 
@@ -71,7 +71,7 @@ Result-oriented **Fullstack Engineer** with 4+ years of experience building scal
 
 ---
 
-## 📌 Portfolio Projects
+## Portfolio Projects
 
 > Projects showcasing architecture, clean design, and modern best practices.
 
@@ -83,13 +83,24 @@ Result-oriented **Fullstack Engineer** with 4+ years of experience building scal
 
 ---
 
-## 🚀 API Starter Kits
+## Frontend Starter Kits
+
+> Ready-to-use templates for rapid back-office and management tool development.
+
+| Starter                                                                       | Framework                                                                                     | Stack                         | Features         |
+| ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ----------------------------- | ---------------- |
+| [Angular Admin Dashboard](https://github.com/faidancode/angular-rbac-starter) | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)  | Angular, Rxjs, Tailwind | Clean Arch, RBAC |
+
+
+---
+
+## API Starter Kits
 
 > Ready-to-use boilerplates for rapid backend development.
 
 | Starter                                                                       | Framework                                                                                     | Stack                         | Features         |
 | ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ----------------------------- | ---------------- |
-| [api-starter-nestjs](https://github.com/faidancode/nest-typeorm-rbac-starter) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)  | NestJS · TypeScript · TypeORM | Clean Arch, RBAC |
-| [api-starter-dotnet](https://github.com/faidancode/netcore-api-rbac-starter)  | ![.NET](https://img.shields.io/badge/.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white) | .NET Core · EF Core           | Clean Arch, RBAC |
+| [NestJS API Starter](https://github.com/faidancode/nest-typeorm-rbac-starter) | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)  | NestJS · TypeScript · TypeORM | Clean Arch, RBAC |
+| [.Net Core API Starter](https://github.com/faidancode/netcore-api-rbac-starter)  | ![.NET](https://img.shields.io/badge/.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white) | .NET Core · EF Core           | Clean Arch, RBAC |
 
 ---
